@@ -1,0 +1,27 @@
+
+
+.menu_container {
+    background-color: #e8cfb1;
+    width: 60%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.menu {
+    background-color: rgb(243, 222, 197);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+
+a:hover {
+    color: blue;
+}
+
+
+a.active {
+    color: green;
+}

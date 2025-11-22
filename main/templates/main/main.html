@@ -1,0 +1,17 @@
+{% load static %}
+{% load menu_tags %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href={% static "main/style.css" %}>
+    <title>Задание</title>
+</head>
+<body>
+    {% draw_menu 'Меню1' %}
+    {% draw_menu 'Menu2' %}
+</body>
+</html>
